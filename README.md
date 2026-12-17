@@ -6,7 +6,9 @@ I'm a marketer with no coding background. Everything here was built by describin
 
 ## What I've built
 
-**[marketing-toolkit](https://github.com/edmagdajr/marketing-toolkit)**: nine apps, 42 tools and two guides for founders and marketers. Every one is a single HTML page you can open, copy and adapt.
+**[marketing-toolkit](https://github.com/edmagdajr/marketing-toolkit)**: nine apps, 42 tools and two guides for founders and marketers. Every one is a single HTML page you can open, copy and adapt. It also holds the prompts behind the AI tools and a starter template for building your own.
+
+**[claude-skills](https://github.com/edmagdajr/claude-skills)**: five skills I use with Claude for SEO and AI search audits, LinkedIn, local listings, accessibility and mobile work.
 
 | Start here | What it is |
 |---|---|
